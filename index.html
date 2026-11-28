@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>პერსონალური პორტფოლიო</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- თანამედროვე ფონტი -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ნავიგაცია -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">პორტფოლიო<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">ჩემ შესახებ</a></li>
+                    <li><a href="#skills">უნარები</a></li>
+                    <li><a href="#projects">პროექტები</a></li>
+                    <li><a href="#contact">კონტაქტი</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- მთავარი სექცია (Hero) -->
+    <section id="about" class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <span class="greeting">გამარჯობა, მე ვარ</span>
+                <h1>სახელი გვარი</h1>
+                <h2>დავით სარიშვილი</h2>
+                <p>
+                    ვქმნი თანამედროვე, სწრაფ და ვიზუალურად დახვეწილ ვებ-გვერდებს. 
+                    ჩემი მიზანია იდეების რეალობად ქცევა სუფთა კოდისა და 
+                    მომხმარებელზე ორიენტირებული დიზაინის დახმარებით.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">დამიკავშირდით</a>
+                    <a href="#projects" class="btn btn-secondary">ნამუშევრები</a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <!-- აქ ჩასვი შენი ფოტო -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="პროფილის ფოტო">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- უნარების სექცია -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">ჩემი უნარები</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>HTML5</h3>
+                    <p>სემანტიკური და სტრუქტურირებული მარკირება</p>
+                </div>
+                <div class="skill-card">
+                    <h3>CSS3 / Flexbox</h3>
+                    <p>ადაპტიური (Responsive) და თანამედროვე დიზაინი</p>
+                </div>
+                <div class="skill-card">
+                    <h3>UI / UX დიზაინი</h3>
+                    <p>მომხმარებლისთვის მოსახერხებელი ინტერფეისები</p>
+                </div>
+                <div class="skill-card">
+                    <h3>ოპტიმიზაცია</h3>
+                    <p>სწრაფი ჩატვირთვა და სუფთა კოდის არქიტექტურა</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- პროექტების სექცია -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">რჩეული პროექტები</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>ონლაინ მაღაზია</h3>
+                        <p>სრულად ადაპტიური ელექტრონული კომერციის პლატფორმა თანამედროვე ინტერფეისით.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>კორპორატიული ვებ-გვერდი</h3>
+                        <p>ბიზნეს კომპანიის სავიზიტო საიტი მომსახურების კატალოგითა და საკონტაქტო ფორმით.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>პერსონალური ბლოგი</h3>
+                        <p>მინიმალისტური დიზაინის მქონე ბლოგი სტატიებისა და პორტფოლიოსთვის.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- საკონტაქტო სექცია -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">კონტაქტი</h2>
+            <p class="contact-subtitle">ეს არის რაც მე შევცვალე ამ ვებსაიტში</p>
+            
+            <div class="contact-cards">
+                <div class="contact-box">
+                    <span class="contact-label">ტელეფონის ნომერი</span>
+                    <a href="tel:+995555123456" class="contact-value">+995 579 13 39 95</a>
+                </div>
+                
+                <div class="contact-box">
+                    <span class="contact-label">ელ-ფოსტა</span>
+                    <a href="mailto:example@gmail.com" class="contact-value">sarishvilidavit5@gmail.com</a>
+                </div>
+
+                <div class="contact-box">
+                    <span class="contact-label">ლოკაცია</span>
+                    <span class="contact-value">საქართველო თბილისი/საბურთალო</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ქვედა კოლონტიტული (Footer) -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 სახელი გვარი. ყველა უფლება დაცულია.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
